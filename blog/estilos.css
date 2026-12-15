@@ -28,6 +28,19 @@ a{color:var(--gold-ink)}
 .brand-txt{display:flex;flex-direction:column;line-height:1.05;min-width:0}
 .brand-txt small{display:block;font-family:var(--serif);font-style:italic;font-size:13px;color:var(--muted);letter-spacing:.01em}
 .brand-txt b{display:block;font-family:var(--serif);font-size:18px;font-weight:700;letter-spacing:-.2px;white-space:nowrap}
+/* Volumen del logo y nombre */
+.top .brand-mark{height:72px}
+.brand{gap:12px}
+.brand .brand-txt small{font-size:15px;font-weight:600;color:var(--gold-ink);letter-spacing:.03em}
+.brand-txt b{font-family:var(--serif);font-size:23px;font-weight:800;letter-spacing:-.1px;text-shadow:0 1px 0 #c49a3c,0 2px 0 rgba(138,99,23,.55),0 4px 8px rgba(11,37,69,.28)}
+@media (prefers-color-scheme:dark){:root:not([data-theme="light"]) .brand-txt b{text-shadow:0 1px 0 #8a6317,0 2px 0 rgba(0,0,0,.6),0 0 14px rgba(220,188,110,.3)}}
+:root[data-theme="dark"] .brand-txt b{text-shadow:0 1px 0 #8a6317,0 2px 0 rgba(0,0,0,.6),0 0 14px rgba(220,188,110,.3)}
+footer .brand-txt b{font-size:27px;text-shadow:0 1px 0 #8a6317,0 2px 0 rgba(0,0,0,.6),0 0 14px rgba(220,188,110,.3)}
+footer .brand .brand-txt small{color:#dcbc6e;opacity:1}
+footer .brand-mark{height:96px}
+@media (max-width:360px){.top .brand-mark{height:62px}.brand-txt b{font-size:20px}.brand-txt small{font-size:13px}}
+@media (max-width:440px){.top .brand-mark{height:62px}.top .brand{gap:8px}.top .brand-txt b{font-size:19px}.top .brand .brand-txt small{font-size:13px}}
+
 .top nav{display:flex;gap:16px;font-size:15px;font-weight:600}
 .top nav a{text-decoration:none;color:var(--fg)}
 .top nav a:hover{color:var(--gold-ink)}

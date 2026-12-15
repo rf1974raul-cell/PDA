@@ -64,6 +64,18 @@ footer .brand{color:var(--navy-fg)}
 footer .brand-mark{height:84px;filter:drop-shadow(0 0 12px rgba(220,188,110,.35))}
 footer .brand-txt small{color:var(--navy-fg);opacity:.8}
 footer .brand-txt b{font-size:24px}
+/* Volumen del logo y nombre */
+.top .brand-mark{height:72px}
+.brand{gap:12px}
+.brand .brand-txt small{font-size:15px;font-weight:600;color:var(--gold-ink);letter-spacing:.03em}
+.brand-txt b{font-family:var(--serif);font-size:23px;font-weight:800;letter-spacing:-.1px;text-shadow:0 1px 0 var(--brand-gold),0 2px 0 rgba(138,99,23,.55),0 4px 8px rgba(11,37,69,.28)}
+@media (prefers-color-scheme:dark){:root:not([data-theme="light"]) .brand-txt b{text-shadow:0 1px 0 #8a6317,0 2px 0 rgba(0,0,0,.6),0 0 14px rgba(220,188,110,.3)}}
+:root[data-theme="dark"] .brand-txt b{text-shadow:0 1px 0 #8a6317,0 2px 0 rgba(0,0,0,.6),0 0 14px rgba(220,188,110,.3)}
+footer .brand-txt b{font-size:27px;text-shadow:0 1px 0 #8a6317,0 2px 0 rgba(0,0,0,.6),0 0 14px rgba(220,188,110,.3)}
+footer .brand .brand-txt small{color:var(--navy-accent);opacity:1}
+footer .brand-mark{height:96px}
+@media (max-width:360px){.top .brand-mark{height:62px}.brand-txt b{font-size:20px}.brand-txt small{font-size:13px}}
+
 .like{position:relative;border:0;background:none;padding:2px 4px 0;cursor:pointer;display:flex;flex-direction:column;align-items:center;gap:1px;color:var(--fg);-webkit-tap-highlight-color:transparent}
 .like svg{width:34px;height:30px;overflow:visible}
 .like path{fill:transparent;stroke:var(--brand-gold);stroke-width:2.2;transition:fill .2s,stroke .2s}
