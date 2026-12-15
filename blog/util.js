@@ -6,7 +6,7 @@
   var set = function (k, v) { try { localStorage.setItem(k, v); } catch (e) {} };
   var voted = get(KEY), counts = null;
   var btns = box.querySelectorAll("[data-v]"), res = box.querySelector(".util-res"), fol = box.querySelector(".util-follow");
-  var msg = encodeURIComponent("Hola, Asistente PDA. Leí su artículo «" + title + "» y tengo una duda sobre mi caso.");
+  var msg = encodeURIComponent("Hola, Asistente R&E. Leí su artículo «" + title + "» y tengo una duda sobre mi caso.");
   box.querySelectorAll(".util-wa").forEach(function (a) { a.href = "https://wa.me/" + a.getAttribute("data-num") + "?text=" + msg; });
   function paint() {
     btns.forEach(function (b) { b.setAttribute("aria-pressed", b.getAttribute("data-v") === voted ? "true" : "false"); });

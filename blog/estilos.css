@@ -21,8 +21,11 @@ a{color:var(--gold-ink)}
 .wrap{max-width:760px;margin:0 auto;padding-left:max(16px,env(safe-area-inset-left,0px));padding-right:max(16px,env(safe-area-inset-right,0px))}
 .top{background:var(--surface);border-bottom:1px solid var(--line);position:sticky;top:0;z-index:10}
 .top .wrap{display:flex;align-items:center;justify-content:space-between;gap:12px;padding-block:8px;max-width:1120px}
-.brand{color:var(--fg);display:block}
-.logo{width:112px;height:auto;display:block}
+.brand{color:var(--fg);display:flex;align-items:center;gap:10px;text-decoration:none}
+.brand-mark{width:44px;height:44px;border-radius:11px;flex:none;object-fit:cover;box-shadow:0 1px 4px rgba(0,0,0,.28)}
+.brand-txt{display:flex;flex-direction:column;line-height:1.05;min-width:0}
+.brand-txt small{display:block;font-family:var(--serif);font-style:italic;font-size:13px;color:var(--muted);letter-spacing:.01em}
+.brand-txt b{display:block;font-family:var(--serif);font-size:18px;font-weight:700;letter-spacing:-.2px;white-space:nowrap}
 .top nav{display:flex;gap:16px;font-size:15px;font-weight:600}
 .top nav a{text-decoration:none;color:var(--fg)}
 .top nav a:hover{color:var(--gold-ink)}
