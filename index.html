@@ -54,12 +54,14 @@ body::before{content:"";position:fixed;inset:0 0 auto;height:env(safe-area-inset
 .brand{display:flex;align-items:center;gap:10px;text-decoration:none}
 .brand{color:var(--fg)}
 .brand-wrap{display:flex;align-items:center;gap:6px;min-width:0}
-.brand-mark{width:44px;height:44px;border-radius:11px;flex:none;object-fit:cover;box-shadow:0 1px 4px rgba(0,0,0,.28)}
+.brand-mark{width:auto;height:58px;aspect-ratio:155/180;flex:none;object-fit:contain;filter:drop-shadow(0 2px 4px rgba(11,37,69,.35)) drop-shadow(0 0 1px rgba(196,154,60,.5))}
+@media (prefers-color-scheme:dark){:root:not([data-theme="light"]) .brand-mark{filter:drop-shadow(0 0 10px rgba(220,188,110,.35)) drop-shadow(0 2px 3px rgba(0,0,0,.6))}}
+:root[data-theme="dark"] .brand-mark{filter:drop-shadow(0 0 10px rgba(220,188,110,.35)) drop-shadow(0 2px 3px rgba(0,0,0,.6))}
 .brand-txt{display:flex;flex-direction:column;line-height:1.05;min-width:0}
 .brand-txt small{display:block;font-family:var(--serif);font-style:italic;font-size:13px;color:var(--muted);letter-spacing:.01em}
 .brand-txt b{display:block;font-family:var(--display);font-size:20px;font-weight:700;letter-spacing:.02em;white-space:nowrap}
 footer .brand{color:var(--navy-fg)}
-footer .brand-mark{width:64px;height:64px;border-radius:14px}
+footer .brand-mark{height:84px;filter:drop-shadow(0 0 12px rgba(220,188,110,.35))}
 footer .brand-txt small{color:var(--navy-fg);opacity:.8}
 footer .brand-txt b{font-size:24px}
 .like{position:relative;border:0;background:none;padding:2px 4px 0;cursor:pointer;display:flex;flex-direction:column;align-items:center;gap:1px;color:var(--fg);-webkit-tap-highlight-color:transparent}
@@ -371,7 +373,7 @@ a.post .tag{align-self:flex-start}
 <header class="top">
   <div class="wrap">
     <div class="brand-wrap">
-      <a class="brand" href="#inicio" aria-label="Asistente R&amp;E Consultoría, inicio"><img class="brand-mark" src="/img/escudo-192.jpg" width="44" height="44" alt=""><span class="brand-txt"><small>Asistente</small><b>R&amp;E Consultoría</b></span></a>
+      <a class="brand" href="#inicio" aria-label="Asistente R&amp;E Consultoría, inicio"><img class="brand-mark" src="/img/escudo-logo.webp" width="50" height="58" alt=""><span class="brand-txt"><small>Asistente</small><b>R&amp;E Consultoría</b></span></a>
       <button class="like" id="likeBtn" type="button" aria-pressed="false" aria-label="Me gusta">
         <svg viewBox="0 0 36 32" aria-hidden="true"><path d="M18 30 C4 21 -1 11 6 5.5 C11 2 16 5 18 9 C20 5 25 2 30 5.5 C37 11 32 21 18 30Z"/></svg>
         <span class="like-n" id="likeN"></span>
@@ -590,7 +592,7 @@ a.post .tag{align-self:flex-start}
 <footer>
   <div class="wrap">
     <div>
-      <a class="brand" href="#inicio" aria-label="Asistente R&amp;E Consultoría, inicio"><img class="brand-mark" src="/img/escudo-192.jpg" width="44" height="44" alt=""><span class="brand-txt"><small>Asistente</small><b>R&amp;E Consultoría</b></span></a>
+      <a class="brand" href="#inicio" aria-label="Asistente R&amp;E Consultoría, inicio"><img class="brand-mark" src="/img/escudo-logo.webp" width="50" height="58" alt=""><span class="brand-txt"><small>Asistente</small><b>R&amp;E Consultoría</b></span></a>
       <p style="margin:12px 0 0;opacity:.8;max-width:30em">Asesoría independiente para trámites de AFORE e IMSS. No somos una AFORE ni una dependencia de gobierno.</p>
     </div>
     <div><h4>Enlaces rápidos</h4><ul><li><a href="#requisitos">Requisitos</a></li><li><a href="#consejos">Consejos financieros</a></li><li><a href="#guia">Guía de retiro</a></li><li><a href="#noticias">Blog</a></li><li><a href="#contacto">Contacto</a></li></ul></div>

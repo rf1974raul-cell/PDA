@@ -22,7 +22,9 @@ a{color:var(--gold-ink)}
 .top{background:var(--surface);border-bottom:1px solid var(--line);position:sticky;top:0;z-index:10}
 .top .wrap{display:flex;align-items:center;justify-content:space-between;gap:12px;padding-block:8px;max-width:1120px}
 .brand{color:var(--fg);display:flex;align-items:center;gap:10px;text-decoration:none}
-.brand-mark{width:44px;height:44px;border-radius:11px;flex:none;object-fit:cover;box-shadow:0 1px 4px rgba(0,0,0,.28)}
+.brand-mark{width:auto;height:58px;aspect-ratio:155/180;flex:none;object-fit:contain;filter:drop-shadow(0 2px 4px rgba(11,37,69,.35)) drop-shadow(0 0 1px rgba(196,154,60,.5))}
+@media (prefers-color-scheme:dark){:root:not([data-theme="light"]) .brand-mark{filter:drop-shadow(0 0 10px rgba(220,188,110,.35)) drop-shadow(0 2px 3px rgba(0,0,0,.6))}}
+:root[data-theme="dark"] .brand-mark{filter:drop-shadow(0 0 10px rgba(220,188,110,.35)) drop-shadow(0 2px 3px rgba(0,0,0,.6))}
 .brand-txt{display:flex;flex-direction:column;line-height:1.05;min-width:0}
 .brand-txt small{display:block;font-family:var(--serif);font-style:italic;font-size:13px;color:var(--muted);letter-spacing:.01em}
 .brand-txt b{display:block;font-family:var(--serif);font-size:18px;font-weight:700;letter-spacing:-.2px;white-space:nowrap}
