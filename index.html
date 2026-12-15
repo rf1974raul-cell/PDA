@@ -19,21 +19,21 @@
 <style>
 /* Layout: phone-first app shell — sticky top bar, stacked cards, bottom tab bar on mobile; two-column grid on wide screens */
 :root{
-  --bg:#f2f6fb; --surface:#ffffff; --surface-2:#e5edf7; --fg:#0f2240; --muted:#4f6079;
-  --gold:#1565c0; --gold-ink:#0d55a3; --gold-soft:#e3eefb; --navy:#0b2545; --navy-fg:#e9f0fa; --on-accent:#ffffff; --brand-gold:#c9a45c; --navy-accent:#8cc4ff;
-  --line:#d2dceb; --teal:#0e8a6a; --logo-box:#0b2545; --ok:#0e8a6a; --ok-soft:#dcf3ea; --wa:#1f9d55;
+  --bg:#f4f5f8; --surface:#ffffff; --surface-2:#eaedf2; --fg:#0f1c33; --muted:#535f73;
+  --gold:#c49a3c; --gold-ink:#8a6317; --gold-soft:#f6eddb; --navy:#0b2545; --navy-fg:#eef0f5; --on-accent:#0b2545; --brand-gold:#c49a3c; --navy-accent:#dcbc6e;
+  --line:#d9dde5; --teal:#0e8a6a; --logo-box:#0b2545; --ok:#0e8a6a; --ok-soft:#dcf3ea; --wa:#1f9d55;
   --display:"Barlow Condensed","Arial Narrow",Arial,sans-serif;
   --body:"Barlow",system-ui,-apple-system,"Segoe UI",sans-serif;
   --serif:"Libre Baskerville",Georgia,"Times New Roman",serif;
   --r:14px; --shadow:0 1px 2px rgba(20,30,50,.06),0 6px 20px rgba(20,30,50,.07);
 }
 @media (prefers-color-scheme: dark){:root:not([data-theme="light"]){
-  --bg:#0b1422; --surface:#132036; --surface-2:#1a2a44; --fg:#e8eef8; --muted:#9db0cb;
-  --gold:#5aa5f0; --gold-ink:#8cc4ff; --gold-soft:#132c4d; --navy:#071a33; --navy-fg:#dbe6f5; --on-accent:#06182f; --brand-gold:#d4b36e; --navy-accent:#8cc4ff;
+  --bg:#0a111e; --surface:#121b2c; --surface-2:#1a2638; --fg:#eef0f4; --muted:#a3adbd;
+  --gold:#d8b562; --gold-ink:#e6c77e; --gold-soft:#2a2314; --navy:#060f1f; --navy-fg:#e2e6ee; --on-accent:#0a111e; --brand-gold:#d8b562; --navy-accent:#e6c77e;
   --line:#26395a; --teal:#3cc79f; --logo-box:#1b3a66; --ok:#3cc79f; --ok-soft:#123629; --wa:#27b463; --shadow:0 1px 2px rgba(0,0,0,.3),0 6px 20px rgba(0,0,0,.25); color-scheme:dark}}
 :root[data-theme="dark"]{
-  --bg:#0b1422; --surface:#132036; --surface-2:#1a2a44; --fg:#e8eef8; --muted:#9db0cb;
-  --gold:#5aa5f0; --gold-ink:#8cc4ff; --gold-soft:#132c4d; --navy:#071a33; --navy-fg:#dbe6f5; --on-accent:#06182f; --brand-gold:#d4b36e; --navy-accent:#8cc4ff;
+  --bg:#0a111e; --surface:#121b2c; --surface-2:#1a2638; --fg:#eef0f4; --muted:#a3adbd;
+  --gold:#d8b562; --gold-ink:#e6c77e; --gold-soft:#2a2314; --navy:#060f1f; --navy-fg:#e2e6ee; --on-accent:#0a111e; --brand-gold:#d8b562; --navy-accent:#e6c77e;
   --line:#26395a; --teal:#3cc79f; --logo-box:#1b3a66; --ok:#3cc79f; --ok-soft:#123629; --wa:#27b463; --shadow:0 1px 2px rgba(0,0,0,.3),0 6px 20px rgba(0,0,0,.25); color-scheme:dark}
 
 *{box-sizing:border-box}
@@ -81,9 +81,9 @@ footer .brand-txt b{font-size:24px}
 .top-wa{display:inline-flex;align-items:center;gap:6px;background:var(--wa);color:#fff;text-decoration:none;border-radius:999px;padding:7px 14px;font-weight:600;font-size:14px}
 .top-wa svg{width:16px;height:16px}
 @media (min-width:900px){.nav{display:flex}}
-.ticker{display:flex;align-items:stretch;overflow:hidden;background:#0d47a1;color:#fff;text-decoration:none;border-block:2px solid #0b2545;position:relative}
-.ticker-badge{flex:none;display:flex;align-items:center;gap:6px;background:#0e8a6a;color:#fff;font-family:var(--display);font-weight:700;font-size:14px;letter-spacing:.08em;padding:0 12px 0 max(12px,env(safe-area-inset-left,0px));text-transform:uppercase;z-index:1;box-shadow:6px 0 10px rgba(0,0,0,.18)}
-.ticker-badge i{width:8px;height:8px;border-radius:50%;background:#fff;animation:blink 1s steps(2,start) infinite!important}
+.ticker{display:flex;align-items:stretch;overflow:hidden;background:#0b2545;color:#fff;text-decoration:none;border-block:2px solid #c49a3c;position:relative}
+.ticker-badge{flex:none;display:flex;align-items:center;gap:6px;background:#c49a3c;color:#0b2545;font-family:var(--display);font-weight:700;font-size:14px;letter-spacing:.08em;padding:0 12px 0 max(12px,env(safe-area-inset-left,0px));text-transform:uppercase;z-index:1;box-shadow:6px 0 10px rgba(0,0,0,.18)}
+.ticker-badge i{width:8px;height:8px;border-radius:50%;background:#0b2545;animation:blink 1s steps(2,start) infinite!important}
 .ticker-view{flex:1;overflow:hidden;min-width:0}
 .ticker-track{display:flex;width:max-content;gap:22px;align-items:center;padding-block:9px;animation:tick 22s linear infinite!important;font-family:var(--display);font-weight:700;font-size:16px;letter-spacing:.05em;text-transform:uppercase;white-space:nowrap;will-change:transform}
 .ticker-track b{color:#ffd166}
@@ -112,7 +112,7 @@ footer .brand-txt b{font-size:24px}
 .btn{display:inline-flex;align-items:center;justify-content:center;gap:8px;border:0;cursor:pointer;border-radius:10px;padding:12px 18px;font-family:var(--display);font-size:17px;font-weight:600;letter-spacing:.04em;text-transform:uppercase;text-decoration:none;transition:transform .15s,filter .15s}
 .btn:hover{filter:brightness(1.06)}
 .btn:active{transform:scale(.98)}
-.btn-gold{background:var(--gold);color:var(--on-accent);box-shadow:0 4px 14px rgba(21,101,192,.25)}
+.btn-gold{background:var(--gold);color:var(--on-accent);box-shadow:0 4px 14px rgba(150,112,30,.3)}
 .btn-wa{background:var(--wa);color:#fff}
 .btn-ghost{background:transparent;border:1.5px solid var(--line);color:var(--fg)}
 .btn svg{width:18px;height:18px}
