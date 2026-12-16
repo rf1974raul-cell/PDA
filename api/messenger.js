@@ -44,7 +44,7 @@ module.exports = async (req, res) => {
 
   const registros = [];
   (body.entry || []).forEach(en => {
-    (en.messaging || []).forEach(ev => {
+    (en.messaging || []).concat(en.standby || []).forEach(ev => {
       const m = ev.message;
       if (!m || m.is_echo || !ev.sender || !ev.sender.id) return;
       const adj = (m.attachments || []).map(a => a && a.payload && a.payload.url).filter(Boolean)[0] || "";
